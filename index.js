@@ -176,3 +176,11 @@ function secondLargest(arr) {
 
 console.log(secondLargest([10, 5, 8, 20, 15])); // Output: 15
 
+// Problem 12: Merge Two Arrays and Remove Duplicates
+// Input: [1, 2, 3], [2, 3, 4, 5]
+// Output: [1, 2, 3, 4, 5]
+function mergeAndRemoveDuplicates(arr1, arr2) {
+  let mergedArray = [...arr1, ...arr2];
+  return [...new Set(mergedArray)];
+}      
+console.log(mergeAndRemoveDuplicates([1, 2, 3], [2, 3, 4, 5])); // Output: [1, 2, 3, 4, 5]
