@@ -159,3 +159,20 @@ function pingPongChallenge() {
 }   
 
 pingPongChallenge(); // Output: 1, 2, Ping, 4, Pong, Ping, 7, 8, Ping, Pong, 11, Ping, 13, 14, PingPong, 16, 17, Ping, 19, Pong
+
+// Problem 11: Find the Second Largest Number in an Array
+//  Ekta function likho ja ekta array er moddhe theke second largest number ber korbe.
+
+// Input: [10, 5, 8, 20, 15]
+// Output: 15
+
+function secondLargest(arr) {
+  let uniqueArr = [...new Set(arr)];
+
+  uniqueArr.sort((a, b) => a - b);
+
+  return uniqueArr[uniqueArr.length - 2];
+}
+
+console.log(secondLargest([10, 5, 8, 20, 15])); // Output: 15
+
